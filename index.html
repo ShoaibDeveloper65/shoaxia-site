@@ -6,12 +6,13 @@
   <title>Shoaxia Studio | Web Development & Digital Audits</title>
   <style>
     body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #f8fafc; line-height: 1.6; }
-    .container { max-width: 820px; margin: 0 auto; padding: 60px 20px; }
-    h1 { font-size: 2.4rem; color: #38bdf8; margin-bottom: 10px; }
+    .container { max-width: 820px; margin: 0 auto; padding: 50px 20px; }
+    h1 { font-size: 2.3rem; color: #38bdf8; margin-bottom: 10px; }
     .card { background: #1e293b; padding: 25px; border-radius: 12px; margin-top: 25px; border: 1px solid #334155; }
-    input, textarea, button { width: 100%; padding: 12px; margin-top: 10px; border-radius: 8px; border: none; box-sizing: border-box; }
-    button { background: #38bdf8; color: #0f172a; font-weight: bold; cursor: pointer; }
-    footer { margin-top: 40px; font-size: 0.9rem; color: #94a3b8; }
+    input[type="text"], input[type="email"], input[type="url"], button { width: 100%; padding: 12px; margin-top: 10px; border-radius: 8px; border: none; box-sizing: border-box; }
+    button { background: #38bdf8; color: #0f172a; font-weight: bold; cursor: pointer; margin-top: 15px; }
+    .consent { display: flex; align-items: flex-start; gap: 10px; margin-top: 12px; font-size: 0.9rem; color: #cbd5e1; }
+    footer { margin-top: 40px; font-size: 0.85rem; color: #94a3b8; border-top: 1px solid #334155; padding-top: 20px; }
   </style>
 </head>
 <body>
@@ -23,24 +24,29 @@
       <h2>Our Services</h2>
       <ul>
         <li>Modern High-Converting Clinic & Business Websites</li>
-        <li>Mobile Speed, SEO & Booking Flow Audits</li>
-        <li>Automated Appointment & WhatsApp Lead Capture</li>
+        <li>Mobile Speed, SEO & Appointment Booking Flow Audits</li>
+        <li>Automated Lead Capture & CRM Integration</li>
       </ul>
     </div>
 
     <div class="card">
       <h2>Request a Free Website Audit</h2>
-      <p>Enter your business details below to receive a personalized audit report via email.</p>
-      <form onsubmit="alert('Thank you! Your audit request has been received.'); return false;">
+      <p>Submit your business details below to receive a personalized technical audit report via email.</p>
+      <form onsubmit="alert('Thank you! Your audit report request has been confirmed.'); return false;">
         <input type="text" placeholder="Business / Clinic Name" required />
         <input type="email" placeholder="Work Email Address" required />
         <input type="url" placeholder="Your Website URL" required />
+        <label class="consent">
+          <input type="checkbox" required />
+          <span>I explicitly agree to receive my requested website audit report and follow-up consultation emails from Shoaxia Studio. I understand I can unsubscribe at any time.</span>
+        </label>
         <button type="submit">Request Free Audit</button>
       </form>
     </div>
 
     <footer>
-      Contact: <a href="mailto:contact@shoaxia.studio" style="color:#38bdf8;">contact@shoaxia.studio</a> | © 2026 Shoaxia Studio
+      <strong>Privacy & Anti-Spam Policy:</strong> Shoaxia Studio only sends requested audit reports and 1-on-1 business communications to users who opt in via our form or direct inquiry. We never sell data and immediately honor all opt-out requests.<br/><br/>
+      Contact: <a href="mailto:contact@shoaxia.studio" style="color:#38bdf8;">contact@shoaxia.studio</a> | © 2026 Shoaxia Studio. All rights reserved.
     </footer>
   </div>
 </body>
